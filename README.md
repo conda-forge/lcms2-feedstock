@@ -3,11 +3,13 @@ About lcms2-feedstock
 
 Feedstock license: [BSD-3-Clause](https://github.com/conda-forge/lcms2-feedstock/blob/main/LICENSE.txt)
 
-Home: http://www.littlecms.com/
+Home: https://www.littlecms.com/
 
 Package license: MIT
 
 Summary: Open Source Color Management Engine
+
+Development: https://github.com/mm2/Little-CMS
 
 Current build status
 ====================
@@ -38,13 +40,6 @@ Current build status
               <td>
                 <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=7435&branchName=main">
                   <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/lcms2-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_64_" alt="variant">
-                </a>
-              </td>
-            </tr><tr>
-              <td>osx_arm64</td>
-              <td>
-                <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=7435&branchName=main">
-                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/lcms2-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_arm64_" alt="variant">
                 </a>
               </td>
             </tr>

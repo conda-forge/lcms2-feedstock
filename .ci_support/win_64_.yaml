@@ -1,13 +1,13 @@
 c_compiler:
-- vs2022
+- vs
+c_compiler_version:
+- '2022'
 c_stdlib:
 - vs
 channel_sources:
 - conda-forge
 channel_targets:
 - conda-forge main
-lcms2:
-- '2'
 libjpeg_turbo:
 - '3'
 libtiff:
