@@ -3,11 +3,13 @@ About lcms2-feedstock
 
 Feedstock license: [BSD-3-Clause](https://github.com/conda-forge/lcms2-feedstock/blob/main/LICENSE.txt)
 
-Home: http://www.littlecms.com/
+Home: https://www.littlecms.com/
 
 Package license: MIT
 
 Summary: Open Source Color Management Engine
+
+Development: https://github.com/mm2/Little-CMS
 
 Current build status
 ====================
