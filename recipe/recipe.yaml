@@ -1,0 +1,75 @@
+schema_version: 1
+
+context:
+  version: "2.20"
+
+package:
+  name: lcms2
+  version: ${{ version }}
+
+source:
+  url: https://github.com/mm2/Little-CMS/releases/download/lcms${{ version }}/lcms2-${{ version }}.tar.gz
+  sha256: 18ff5504fa9cc8a2b1f3591180d90ead16c8a2ea78e530523b46eab70e1ca6b9
+  patches:
+    - win_jpegturbo.patch
+
+build:
+  number: 1
+
+requirements:
+  build:
+    - ${{ compiler('c') }}
+    - ${{ stdlib('c') }}
+    - if: unix
+      then:
+        - libtool
+        - make
+    - if: win
+      then: m2-sed
+  host:
+    - libjpeg-turbo
+    - libtiff
+  run_exports:
+    - ${{ pin_subpackage("lcms2") }}
+
+tests:
+  - requirements:
+      run:
+        - pkg-config
+    script:
+      - jpgicc
+      - tificc
+      - linkicc
+      - transicc
+      - psicc
+      - pkg-config --modversion lcms2
+      - pkg-config --cflags lcms2
+      - pkg-config --libs lcms2
+  - package_contents:
+      include:
+        - lcms2.h
+        - lcms2_plugin.h
+      lib:
+        - lcms2
+      bin:
+        - jpgicc
+        - tificc
+        - linkicc
+        - transicc
+        - psicc
+  - if: unix
+    then:
+      script:
+        - test ! -f ${PREFIX}/lib/liblcms2.a
+
+about:
+  homepage: https://www.littlecms.com/
+  license: MIT
+  license_file: LICENSE
+  summary: Open Source Color Management Engine
+  repository: https://github.com/mm2/Little-CMS
+
+extra:
+  recipe-maintainers:
+    - isuruf
+    - hmaarrfk
