@@ -35,7 +35,7 @@ requirements:
 tests:
   - requirements:
       run:
-        - pkg-config
+        - pkgconf
     script:
       - jpgicc
       - tificc
