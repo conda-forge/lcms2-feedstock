@@ -11,7 +11,7 @@ source:
     - win_jpegturbo.patch
 
 build:
-  number: 0
+  number: 1
   run_exports:
     - {{ pin_subpackage("lcms2") }}
 
